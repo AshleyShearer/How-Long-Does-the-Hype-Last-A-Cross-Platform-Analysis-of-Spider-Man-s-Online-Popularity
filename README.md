@@ -15,8 +15,6 @@ Analysis of how online attention changes after the theater release dates of Spid
 
 How does *Brand New Day* sustain online attention after release compared with previous Spider-Man movies, and do TMDB and Wikipedia show similar trends?
 
-The intended audience is Sony Pictures’ Digital Marketing team. Understanding how audience interest changes over time could help inform the timing of promotional content and post-release marketing campaigns.
-
 ## Data Sources
 
 ### The Movie Database (TMDB)
@@ -112,7 +110,6 @@ This project uses publicly available, aggregated data and does not collect perso
 
 An identifying User-Agent and two-second pauses during TMDB collection were used to support responsible web data collection.
 
-Spidey Tracker was originally considered as a potential data source but was excluded due to Sony Pictures’ website terms of use.
 
 ## Limitations
 
@@ -134,4 +131,3 @@ For entertainment marketing teams, monitoring multiple digital platforms over ti
 - [The Movie Database – Daily ID Exports](https://developer.themoviedb.org/docs/daily-id-exports)
 - [Wikimedia Pageviews API](https://wikimedia.org/api/rest_v1/)
 - [Web Data Science – Brian Keegan](https://cuinfoscience.github.io/Web-Data-Science-Book/)
-- [Sony Pictures – Terms of Use](https://www.sonypictures.com/corp/tos.html)
