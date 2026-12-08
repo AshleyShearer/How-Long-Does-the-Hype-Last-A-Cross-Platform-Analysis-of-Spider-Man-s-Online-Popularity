@@ -1,4 +1,5 @@
-# How Long Does the Hype Last? A Cross-Platforms Analysis of Spider-Man's Online Popularity
+# How Long Does the Hype Last?
+##A Cross-Platforms Analysis of Spider-Man's Online Popularity
 
 Author: Ashley Shearer
 
