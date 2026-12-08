@@ -131,3 +131,6 @@ For entertainment marketing teams, monitoring multiple digital platforms over ti
 - [The Movie Database – Daily ID Exports](https://developer.themoviedb.org/docs/daily-id-exports)
 - [Wikimedia Pageviews API](https://wikimedia.org/api/rest_v1/)
 - [Web Data Science – Brian Keegan](https://cuinfoscience.github.io/Web-Data-Science-Book/)
+
+# AI Statement
+I followed a Think → AI → Think approach: I created meaningful work myself before utilizing AI, used AI to support rather than replace my thinking, and critically evaluated its responses. I understand the components of this repository and could explain my reasoning and how AI contributed to it.  
