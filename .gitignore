@@ -7,3 +7,5 @@ data/merged.csv
 data/sample_clean.csv
 data/sample_merged.csv
 data/sample_popularity_clean.csv
+figures/popularity_bars.png
+figures/popularity_lines.png
